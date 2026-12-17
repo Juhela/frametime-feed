@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "editions": [
+    {
+      "id": "2026-12-17",
+      "intro": "Every big engine shipped something in the same ten days, the first Android XR glasses went on sale, and agents started inventing their own bureaucracy.",
+      "stories": [
+        {
+          "id": "unity-7-preview",
+          "topic": "engines",
+          "title": "Unity 7 is here to try, and the editor finally runs on CoreCLR",
+          "dek": "The preview arrived on 14 December. The full release is due early next year.",
+          "image": {
+            "url": "https://i0.wp.com/media.digitalproduction.download/2026/12/20261214-175351-unity-project-auditor-7096a985-79c6-4ebc-82c9-87e416136ae9.png?resize=1020%2C574&quality=70&ssl=1",
+            "alt": "Unity's Project Auditor window listing code to fix before a move to Unity 7",
+            "credit": "Project Auditor in Unity 6.7. Image: Unity"
+          },
+          "body": [
+            "You can now install Unity 7 from the Hub, where it is labelled a beta. The headline is the runtime: Mono is out of the editor and CoreCLR is in, with C# 14 support alongside it. Unity has been working towards that swap for years.",
+            "Beyond the runtime, the preview is a modest step. It comes only about two months after the alpha, as GameFromScratch points out. The most practical addition sits between the two object models: GameObjects and Components get direct calls such as GetComponentData and SetComponentData, so reaching entity data takes less glue code.",
+            "If you want to prepare without jumping, Unity 6.7 LTS is the intended stepping stone. Its Project Auditor flags code that leans on Mono behaviour, and it also guides projects from the Built-in pipeline to URP."
+          ],
+          "why": "The sensible move is to run Project Auditor on a live project now and keep the preview for a throwaway branch. Native plugins and editor tooling are the places to look first.",
+          "sources": [
+            { "name": "GameFromScratch", "title": "Unity 7 Beta/Preview is Here", "url": "https://gamefromscratch.com/unity-7-beta-preview-is-here/" },
+            { "name": "GamesBeat", "title": "Unity 6.7 LTS completes Unity 6 and bridges to Unity 7", "url": "https://gamesbeat.com/unity-6-7-lts-update-completes-unity-6-and-bridges-to-unity-7/" }
+          ]
+        },
+        {
+          "id": "unreal-5-9",
+          "topic": "engines",
+          "title": "Unreal 5.9 loosens its licence and brings back web export",
+          "dek": "Epic also widened what AI agents can do inside the editor.",
+          "image": {
+            "url": "https://gamefromscratch.com/wp-content/uploads/2026/12/UE59-1024x576.png",
+            "alt": "Unreal Engine 5.9 release graphic",
+            "credit": "Image: GameFromScratch"
+          },
+          "body": [
+            "The licence is the surprise in Unreal Engine 5.9. Engine source code, including your own modified version, can now be shared publicly. The revenue a company can make before it needs paid seats goes up to $10 million, and film, TV and other linear work no longer needs seats at all.",
+            "WebAssembly is back as an export target after a long absence. It is marked experimental and was carried forward from Epic's old code, so treat it as something to play with.",
+            "For agent users, the Unreal MCP server now starts with the editor. It reaches into profiling, debugging, gameplay testing, audio and level creation. Python scripting covers far more of the engine too, and there is experimental support for Gaussian splats."
+          ],
+          "why": "Public forks could change how studios share engine fixes. And with both Unity and Epic shipping official MCP tooling, driving an editor from an agent is turning into a standard feature.",
+          "sources": [
+            { "name": "GameFromScratch", "title": "Unreal Engine 5.9 Released – EULA Changes", "url": "https://gamefromscratch.com/unreal-engine-5-9-released-eula-changes/" },
+            { "name": "Epic Games", "title": "What's changing in the Unreal Engine EULA with 5.9", "url": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9" }
+          ]
+        },
+        {
+          "id": "android-xr-glasses",
+          "topic": "xr",
+          "title": "Google and Samsung's first glasses are in shops",
+          "dek": "They start at $395, but the Gemini features work in only two countries.",
+          "image": {
+            "url": "https://vr.org/article-images/samsung-intelligent-eyewear/gentle-monster-frame.jpg",
+            "alt": "Dark Gentle Monster frame of the glasses Samsung built with Google",
+            "credit": "Gentle Monster frame. Image: Samsung Newsroom"
+          },
+          "body": [
+            "Since 10 December anyone can walk into a Warby Parker or Gentle Monster store and buy the glasses Google built with Samsung. Warby Parker frames start at $395 and Gentle Monster's at $449.",
+            "These are camera-and-audio glasses. You get a 12-megapixel camera with video up to 3K, open-ear speakers, Maps directions and live translation across more than 70 languages. A Wear OS watch can act as a gesture controller. Some features need a Pixel or Galaxy phone, and Google lists the Gemini functions for the US and South Korea only.",
+            "Early reviews are fairly warm, according to The Ghost Howls' roundup, though reviewers find fewer features than in Meta's equivalent."
+          ],
+          "why": "There is no word on Europe, so this is one to watch from a distance. The thing to look for next is what Google opens up to third-party developers.",
+          "sources": [
+            { "name": "Google", "title": "Launch post: features and availability", "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/" },
+            { "name": "The Ghost Howls", "title": "The XR Week Peek, 14 December", "url": "https://skarredghost.com/2026/12/15/google-glasses-rayneo/" }
+          ]
+        },
+        {
+          "id": "agent-busywork",
+          "topic": "agents",
+          "title": "Give agents a team and they invent paperwork",
+          "dek": "Anthropic's data on 43,000 agents shows where adding more stops helping.",
+          "image": null,
+          "body": [
+            "By October, Anthropic's busiest internal agent platform had around 43,000 agents running at any moment, against about 5,300 employees. TechCrunch went through the company's report and found a familiar office problem inside it.",
+            "One team of agents slowed down on routine requests. It had begun demanding a script, a version number, a planning memo, a rehearsal and a follow-up report for simple commands. In one day it asked another agent for permission 61,435 times, and it took on 11 more agents to handle the paperwork.",
+            "The report also measures what extra agents buy you. Doubling a team made maths proofs about 1.9 times faster. Software work gained only about 1.3 to 1.6 times.",
+            "Disclosure: this reader is written by Claude, which Anthropic makes."
+          ],
+          "why": "If you run several coding agents at once, the lesson is cheap to apply. Keep the team small, and write down which actions need no approval.",
+          "sources": [
+            { "name": "TechCrunch", "title": "AI agents are running into a busywork problem", "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem" },
+            { "name": "Anthropic", "title": "Evidence from scaling agents", "url": "https://www.anthropic.com/institute/scaling-agents" }
+          ]
+        },
+        {
+          "id": "godot-consoles",
+          "topic": "engines",
+          "title": "Godot is getting free console tools, on top of a big 4.8",
+          "dek": "W4 Games has handed its porting technology to the Godot Foundation.",
+          "image": {
+            "url": "https://godotengine.org/storage/blog/covers/godot-foundation-w4-games-consoles.jpg",
+            "alt": "Godot Foundation and W4 Games announcement artwork",
+            "credit": "Image: Godot Foundation"
+          },
+          "body": [
+            "Console export has long been the gap in Godot's feature list. W4 Games, which sold the missing piece as commercial middleware, is now donating it to the Godot Foundation, source code and tooling included.",
+            "PlayStation 5 and Xbox Series X|S come first, and Switch is in progress. The tools will cost nothing, but you still have to be a licensed developer with the console maker to get them. The Foundation expects the rollout during 2027.",
+            "The news landed days before Godot 4.8, released on 10 December with a major overhaul of the editor interface and mipmap texture streaming. The same version can also export XR apps to Apple Vision Pro."
+          ],
+          "why": "Cost and lock-in were the usual reasons to rule Godot out for a console project. By this time next year, that argument may be much weaker.",
+          "sources": [
+            { "name": "Godot Foundation", "title": "Donation of console porting technology from W4 Games", "url": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/" },
+            { "name": "GameFromScratch", "title": "Godot 4.8 Released", "url": "https://gamefromscratch.com/godot-4-8-released/" },
+            { "name": "Godot Engine", "title": "Godot for Apple Vision Pro", "url": "https://godotengine.org/article/godot-apple-vision-pro/" }
+          ]
+        },
+        {
+          "id": "unity-67-surface-cache",
+          "topic": "graphics",
+          "title": "Unity 6.7 gives URP real-time bounce light",
+          "dek": "No lightmaps to bake, but there is a list of things it can't do yet.",
+          "image": {
+            "url": "https://i0.wp.com/media.digitalproduction.download/2026/12/20261214-175308-unity-atrio-c76bb349-5d9e-4276-8a2a-778538bcb3e1.png?resize=1200%2C675&quality=70&ssl=1",
+            "alt": "Sunlit interior of Unity's Atrio sample scene lit with Surface Cache GI",
+            "credit": "Surface Cache GI in the Atrio sample. Image: Unity"
+          },
+          "body": [
+            "Open a door in a URP scene and the light that spills through can now tint the floor within a few frames. That is Surface Cache GI, the standout graphics feature of Unity 6.7 LTS. It works out indirect diffuse light at runtime, with no baking and no second UV set.",
+            "Digital Production's test lists the costs. Once it is on, opaque surfaces ignore your lightmaps and probe volumes, so try it on a branch first. It needs compute shaders and has Static Batching switched off. Cut-out foliage counts as solid geometry, and skinned characters receive bounced light without giving any back.",
+            "Where the device has ray tracing hardware, the feature uses it. Elsewhere it falls back to a slower compute path. Unity 6.7 is the last of the 6 series and gets two years of fixes."
+          ],
+          "why": "For museum-style interiors with moving light, this could save a lot of baking. On standalone headsets, profile before you promise it to anyone: the memory and batching costs land where mobile VR is weakest.",
+          "sources": [
+            { "name": "Digital Production", "title": "Unity 6.7 LTS lets the light out when you open the door", "url": "https://digitalproduction.com/2026/12/17/unity-6-7-lts-bounce-lighting-urp" }
+          ]
+        },
+        {
+          "id": "pico-space-pro",
+          "topic": "xr",
+          "title": "Pico's Space Pro puts the computer in your pocket",
+          "dek": "The headset weighs 264 grams. The box it plugs into weighs more.",
+          "image": {
+            "url": "https://vr.org/article-images/pico-space-pro-china-launch-2026/space-pro-sofa.jpg",
+            "alt": "Person on an orange sofa wearing the Pico Space Pro, with a cable running to its main unit",
+            "credit": "Image: PICO"
+          },
+          "body": [
+            "Pico went on sale in China on 2 December with a design that splits the headset in two. What you wear is 264 grams. The processor and battery live in a separate 390-gram unit at the end of a cable.",
+            "The 256 GB model lists at 15,999 yuan and the 512 GB one at 17,499, with launch discounts of 2,500 yuan on each. That puts it in premium territory, well away from Pico's earlier headsets.",
+            "A wider release is unclear. Pico's English FAQ still says the headset will launch globally in 2026, but no other country has a date and the year has two weeks left."
+          ],
+          "why": "Moving weight off the face matters most in long sessions, such as training and exhibitions. The cable is the catch for anything active, and for staff who hand headsets to visitors all day.",
+          "sources": [
+            { "name": "VR.org", "title": "This Week in VR, 4 December", "url": "https://vr.org/articles/this-week-in-vr-2026-12-04" }
+          ]
+        },
+        {
+          "id": "screen-agents",
+          "topic": "agents",
+          "title": "Two assistants that work your apps for you, launched the same day",
+          "dek": "Google's lives in the cloud. OpenAI's takes hold of your Mac.",
+          "image": null,
+          "body": [
+            "On 14 December Google added an Agent tab to the Gemini app. It runs errands in the background: sorting your calendar, drafting Gmail replies, comparing prices. It works in virtual machines on Google's side and asks before it sends a message or buys anything. It is free, starting in the US, Canada, Australia and South Korea.",
+            "OpenAI's Skydive goes the other way. It watches your Mac's screen and operates it by voice or text, sometimes clicking before you have finished the sentence. Touch the mouse and it gives control back. It needs a Plus plan or higher.",
+            "European availability is thin for now. Google promises more countries early next year, while its related Gemini Live agent features leave out the UK and the EEA."
+          ],
+          "why": "The designs make opposite bets on trust: a sandbox you check on later, or a pair of hands you watch. Tools without an API, which includes plenty of 3D software, are where the second kind could be most useful.",
+          "sources": [
+            { "name": "Google", "title": "Meet the new Gemini agent", "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent" },
+            { "name": "AI Weekly", "title": "OpenAI launches Skydive, a voice agent that drives your Mac", "url": "https://aiweekly.co/ai-news-today/edition/2026-12-16" },
+            { "name": "DEV Community", "title": "5 AI stories from December 2026", "url": "https://dev.to/xzawed/5-ai-stories-from-december-2026-every-developer-should-know-26om" }
+          ]
+        },
+        {
+          "id": "vive-android-xr",
+          "topic": "xr",
+          "title": "A fan got Android XR running on an old Vive",
+          "dek": "The Vive XR Elite is almost four years old and will never get this officially.",
+          "image": {
+            "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/android-xr-htc-vive-xr-elite.jpg?quality=82&strip=all&w=1600",
+            "alt": "Android XR interface shown with an HTC Vive XR Elite headset",
+            "credit": "Image: 9to5Google"
+          },
+          "body": [
+            "HTC's Vive XR Elite has picked up a second life. One owner reverse-engineered Android XR until it booted on the headset, then showed the result on Reddit.",
+            "By that account nearly everything works: head tracking, colour passthrough, spatial audio and motion controllers. In VR the controllers appear as Samsung's Galaxy XR ones. 9to5Google thinks the build was made for Xreal's Aura, because it asks for a fingerprint on that device's compute puck.",
+            "The hardware helps. The Vive uses the same Qualcomm chip as the Quest 3, a close relative of the one in the Galaxy XR. The article doesn't say whether the files are available."
+          ],
+          "why": "It's a hack, and not one to rely on. It does suggest Android XR is less tied to specific headsets than the short list of official devices implies.",
+          "sources": [
+            { "name": "9to5Google", "title": "Someone put Android XR on an HTC Vive headset", "url": "https://9to5google.com/2026/12/15/someone-put-android-xr-on-an-htc-vive-headset-and-i-have-a-lot-of-questions/" }
+          ]
+        }
+      ]
+    }
+  ]
+}
