@@ -14,6 +14,7 @@ need(ids == sorted(set(ids), reverse=True), "editions must be newest first, no r
 need(1 <= len(ids) <= 8, "keep 1 to 8 editions")
 for e in f["editions"]:
     date.fromisoformat(e["id"]); need(text(e["intro"], 400), e["id"] + " intro")
+    need("note" not in e or text(e["note"], 500), e["id"] + " note")
     need(1 <= len(e["stories"]) <= 10, e["id"] + " needs 1 to 10 stories")
     sids = [s["id"] for s in e["stories"]]; need(len(set(sids)) == len(sids), "repeated story id")
     for s in e["stories"]:
