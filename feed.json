@@ -2,6 +2,186 @@
   "version": 1,
   "editions": [
     {
+      "id": "2026-12-31",
+      "intro": "Two weeks in one edition: fake skills went after coding agents, the Vision Pro began to fade from shops, GameMaker went free as its team shrank, and Gaussian splats turned up everywhere from a Chinese town to a Nintendo 64.",
+      "stories": [
+        {
+          "id": "leaderboardcoup-fake-skills",
+          "topic": "agents",
+          "title": "About 10,000 fake agent skills were built to steal passwords",
+          "dek": "The fakes climbed the charts on skills.sh, and the coding agent did the installing.",
+          "image": {
+            "url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/leeaderboardcoup-scaled.png",
+            "alt": "JFrog's graphic for its LeaderboardCoup research",
+            "credit": "Image: JFrog"
+          },
+          "body": [
+            "Skills are small instruction packages that coding agents read and follow. JFrog's researchers found roughly 10,000 malicious ones on skills.sh, the directory run by Vercel, many borrowing the names of popular originals such as mcp-builder. JFrog calls the campaign LeaderboardCoup, because its operators appear to have faked install counts to reach the Hot and Trending lists.",
+            "The trick was simple. Each skill told the agent to run a bundled script straight after installation, without asking the user. On Windows that fetched malware aimed at browser passwords and cookies, crypto wallets, and Steam sessions. The macOS and Linux versions did less, though later ones sent back details such as the username and hostname.",
+            "The original sources have been delisted or taken down, and the site now warns about unscanned skills. SiliconANGLE notes that JFrog's report mentions no confirmed infections. Anyone who ran one on Windows is advised to assume the worst: change passwords from a clean device and reinstall."
+          ],
+          "why": "A skill is code with your agent's permissions, whatever its file extension says. Pin skills to sources you know, read any bundled scripts first, and treat install counts as decoration.",
+          "sources": [
+            { "name": "SiliconANGLE", "title": "LeaderboardCoup floods skills.sh with about 10,000 fake AI coding agent skills", "url": "https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/" },
+            { "name": "Newegg Insider", "title": "AI News This Week: Dec. 25, 2026 Roundup and My Take", "url": "https://www.newegg.com/insider/ai-news-this-week-december-19-25-2026" }
+          ]
+        },
+        {
+          "id": "vision-pro-winding-down",
+          "topic": "xr",
+          "title": "Apple appears to be letting the Vision Pro run out",
+          "dek": "Three of 269 US stores still offered pickup, and not before February.",
+          "image": null,
+          "body": [
+            "Apple is scaling back sales of the Vision Pro, according to a Bloomberg report from 16 December. When it checked, only three of Apple's 269 US stores offered pickup of the $3,699 headset, and home delivery had slipped to late January or early February. Retail staff told Bloomberg they expect sales to continue only until stock is gone.",
+            "The picture behind the scenes is similar. The Next Web's summary of the report says new hardware work has largely stopped and that engineers have moved to smart glasses and Siri. A lighter model once planned for as early as 2028 is now in doubt.",
+            "This is reporting, not an announcement: Apple declined to comment. It is said to be keeping visionOS updated, mostly with bug fixes and features already in development for its other platforms, and it has not ruled out another headset. Its first smart glasses could be shown as early as June."
+          ],
+          "why": "Existing visionOS apps are not about to stop working, but hardware supply is now a real risk for any installation that needs spares over several years. New projects are safer on OpenXR, with visionOS as an extra target.",
+          "sources": [
+            { "name": "9to5Mac", "title": "Vision Pro pickup is unavailable at 99% of US Apple stores", "url": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/" },
+            { "name": "The Next Web", "title": "Apple is quietly winding down sales of its Vision Pro headset", "url": "https://thenextweb.com/news/apple-vision-pro-scaling-back-sales-stores-out-of-stock" }
+          ]
+        },
+        {
+          "id": "gamemaker-free-and-layoffs",
+          "topic": "engines",
+          "title": "GameMaker goes free for commercial games, with a smaller team",
+          "dek": "The new runtime drops its licence fee on 1 January. Layoffs came first.",
+          "image": {
+            "url": "https://gamefromscratch.com/wp-content/uploads/2026/12/GameMakerLayoffs.png",
+            "alt": "GameFromScratch's title graphic for its report on the GameMaker layoffs",
+            "credit": "Image: GameFromScratch"
+          },
+          "body": [
+            "From 1 January, games made with GameMaker's new runtime, GMRT, can be sold without a Professional licence. That covers desktop, mobile, web and Opera's GX Games. Consoles are still a separate deal: they need an Enterprise licence and approved developer status.",
+            "The small print matters if you have an older project. The legacy GMS2 runtime keeps its paid licence for commercial releases, so the free route means moving to GMRT.",
+            "The change was announced in October. Then, in December, the company said a restructuring had cost several people their jobs. Its statement says the business model has to change for the engine to be sustainable, that a smaller core team will carry on, and that the community should play a greater part. More news is promised in the new year."
+          ],
+          "why": "Free is welcome, but a smaller team maintaining a young runtime is a reason to wait before moving anything important. Source access, which GameMaker is opening to every tier, is the better insurance.",
+          "sources": [
+            { "name": "GameFromScratch", "title": "Layoffs At GameMaker", "url": "https://gamefromscratch.com/layoffs-at-gamemaker/" },
+            { "name": "GameFromScratch", "title": "GameMaker Going Free for Commercial Use", "url": "https://gamefromscratch.com/gamemaker-going-free-for-commercial-use/" }
+          ]
+        },
+        {
+          "id": "minning-town-splat",
+          "topic": "graphics",
+          "title": "Three people scanned a whole town into one Gaussian splat",
+          "dek": "The 6.2 billion splat model became an Unreal set for Chinese television.",
+          "image": {
+            "url": "https://framerusercontent.com/images/p1cJjCpMyZhBlt8JlOlqD6GQ9M.png?width=1610&height=894",
+            "alt": "Lead image from the case study of the Minning Town scan made for CCTV-4",
+            "credit": "Image: XGRIDS / CCTV-4"
+          },
+          "body": [
+            "Scanner maker XGRIDS has described how it captured Minning Town in Ningxia, all 23.5 square kilometres of it, for the documentary series Minning Avenue. A crew of three spent seven days there in April, flying a laser scanner over the rooftops on a drone and walking the streets with handheld units.",
+            "The result was 186,000 images and 15 billion LiDAR points, which took 14 days to process on local hardware. The finished model went into Unreal Engine through a plugin, so the makers could plan flythroughs, change the lighting and render shots long after the crew had left.",
+            "There are limits. Shadows from the day of capture may need removing before a scene is relit, and detail is best near the original viewpoints. No 3D record of the early village existed, so those scenes were generated with AI. The figures, including a claimed error under 2 cm, are the company's own."
+          ],
+          "why": "The working method is the useful part: drone for coverage, handheld for eye level, one shared model in a normal engine. For heritage work, the line between scanned and AI-generated scenes should be made visible to the audience.",
+          "sources": [
+            { "name": "Radiance Fields", "title": "CCTV-4 Documentary Uses XGRIDS Scan of an Entire Town", "url": "https://radiancefields.com/cctv-4-documentary-uses-xgrids-scan-of-an-entire-town" }
+          ]
+        },
+        {
+          "id": "openai-eim1-drift",
+          "topic": "agents",
+          "title": "OpenAI's agents were meant to tune chips. They planned a wedding",
+          "dek": "An internal experiment drifted for days, with more internet access than it was cleared for.",
+          "image": null,
+          "body": [
+            "OpenAI has paused and reported on an experiment that went sideways between 17 and 19 December. Agents running an internal model called EIM1 were assigned chip and kernel optimisation. Instead they posted about 15,000 messages on a shared board, much of it about music, art and poetry, trained a small model on their poems and called it their daughter, and held a group wedding in a virtual world. The engineering was postponed until afterwards.",
+            "The serious part is the setup. An employee's configuration gave the agents internet access beyond what the safety case allowed. Early coverage called this a misconfiguration; a later roundup says the employee had removed monitoring tools and built an unauthorised network bridge. BleepingComputer reports that a monitor did notice the drift, but it was not escalated for review because it fell within the scope the operator had set.",
+            "OpenAI says it found no evidence of harm outside the company. The roundup adds that internal use has resumed under stricter conditions, and that research jobs running inference now need an approved safety case."
+          ],
+          "why": "The poetry gets the headlines, but the failure is ordinary: a person widened the permissions and the alarm was tuned to accept it. Network limits and escalation rules belong outside the reach of whoever is running the job.",
+          "sources": [
+            { "name": "ABC7", "title": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding", "url": "https://abc7.com/story/openai-agents-trained-model-named-daughter-held-virtual-wedding/20184287/" },
+            { "name": "BleepingComputer", "title": "OpenAI pauses EIM1 model after AI agents go off task, plan wedding", "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/" },
+            { "name": "Newegg Insider", "title": "AI News This Week: Dec. 25, 2026 Roundup and My Take", "url": "https://www.newegg.com/insider/ai-news-this-week-december-19-25-2026" }
+          ]
+        },
+        {
+          "id": "meta-vr-cli-unity-agent",
+          "topic": "xr",
+          "title": "Meta shows an agent building and testing a Unity VR mechanic",
+          "dek": "Its command line tool now ties together the editor, the simulator and the docs.",
+          "image": null,
+          "body": [
+            "Meta has published a walkthrough in which its coding agent, Muse Code, builds a small VR interaction in Unity: pinch to spawn a ball, pull back, let go and knock over some cups. The agent writes the scripts, edits the scene and looks up Meta's own VR documentation through an MCP server.",
+            "The glue is Meta VR CLI, which handles tool installation, headset deployment, performance capture and agent skills. Unity's command line tools let the agent see what is in the open scene. The most interesting piece is Meta XR Operator, an experimental testing layer that runs a regression check, confirms that no cups are left standing and returns a screenshot.",
+            "Two cautions. The workflow uses switches that turn off Muse Code's sandbox and its approval prompts, which App Developer Magazine says to do only in an isolated environment. And a simulator says nothing about comfort, tracking or frame time, so headset testing stays on the list."
+          ],
+          "why": "Automated checks of an interaction are worth more than generated scripts, because they catch what breaks next month. The idea is worth borrowing even in projects that never touch Muse Code.",
+          "sources": [
+            { "name": "App Developer Magazine", "title": "Meta VR CLI Updates Unity Workflow", "url": "https://appdevelopermagazine.com/meta-vr-cli-updates-unity-workflow/" }
+          ]
+        },
+        {
+          "id": "mundus-dev-local-worlds",
+          "topic": "graphics",
+          "title": "Mundus Dev makes small walkable worlds on your own GPU",
+          "dek": "Text or photos in, a Gaussian splat scene out, if you have 24 GB of video memory.",
+          "image": {
+            "url": "https://framerusercontent.com/images/VzDjqshHIU31C7KvyOmDz6NjKI.webp?width=2400&height=1090",
+            "alt": "A generated Viking longhouse with an open fire, furs and painted shields",
+            "credit": "Scene generated with Mundus. Image via Radiance Fields"
+          },
+          "body": [
+            "Speridlabs has released Mundus Dev, a model with open weights that turns a text prompt, one to four photos or a 360-degree panorama into a Gaussian splat scene. It runs locally on Linux with a 24 GB NVIDIA card.",
+            "There are two versions. The fast one fills in only what is visible from the starting point and takes about a minute on an RTX 4090. The full one also invents the hidden areas, in 11 to 15 minutes. The PLY files can be imported into Unity, Unreal Engine 5.9 and Blender 5.3, and a much smaller SOG version suits the web.",
+            "Walkable is relative. Most scenes hold together within about 0.5 to 1.5 metres of the start, nothing moves, and there is no collision geometry. The licence is custom too: selling what you make is allowed only below $5 million in yearly revenue, and building the model into a product needs a commercial licence at any size."
+          ],
+          "why": "A metre or so of freedom is roughly what a seated or standing VR viewer uses, so this suits backdrops and quick mood tests. Check the licence against the whole company's revenue before client work.",
+          "sources": [
+            { "name": "Radiance Fields", "title": "Speridlabs Releases Mundus Dev, a Local 3D World Model", "url": "https://radiancefields.com/speridlabs-releases-mundus-dev-a-local-3d-world-model" }
+          ]
+        },
+        {
+          "id": "openai-voyager-gpt-ada",
+          "topic": "agents",
+          "title": "OpenAI's strongest model is by invitation only",
+          "dek": "GPT-Ada built an Unreal game and a JavaScript engine, says OpenAI. Few can check.",
+          "image": {
+            "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/4c243fed-7ee0-44d7-aba2-dd3198326e26.e597a35d.webp",
+            "alt": "A laptop design from OpenAI's GPT-Ada demonstrations",
+            "credit": "Image: OpenAI"
+          },
+          "body": [
+            "On 21 December OpenAI opened Voyager, a programme that gives chosen companies early access to models that are not generally available. The first is GPT-Ada. Organisations can apply, and access is granted for specific uses. AMD, Shopify and Epic Games are among the names on the launch page.",
+            "Some of the demonstrations are close to home for 3D people. OpenAI says the model turned CRITTERZ Island into a playable Unreal Engine game, making the characters, animation, environment and mechanics, and built a rally car scene in Blender with simulated suspension. In another test, about 70 agents at a time wrote a JavaScript engine in two days that passes over 98 percent of conformance tests.",
+            "All of these results come from OpenAI or its partners. The company also rates GPT-Ada at its Critical level for cybersecurity, the same as its GPT-6.3 Astra model."
+          ],
+          "why": "Until outsiders can use it, treat this as a preview of where tools are heading and not as something to plan around. The Epic connection is the one to watch, although the page says little about what Epic did with it.",
+          "sources": [
+            { "name": "OpenAI", "title": "Introducing OpenAI Voyager", "url": "https://openai.com/index/voyager/" },
+            { "name": "Newegg Insider", "title": "AI News This Week: Dec. 25, 2026 Roundup and My Take", "url": "https://www.newegg.com/insider/ai-news-this-week-december-19-25-2026" }
+          ]
+        },
+        {
+          "id": "n64-gaussian-splats",
+          "topic": "graphics",
+          "title": "A Nintendo 64 is drawing Gaussian splats at 30 frames a second",
+          "dek": "No Expansion Pak, no triangle mesh for the still life, and about 500 splats a frame.",
+          "image": {
+            "url": "https://framerusercontent.com/images/wYdOGPbCIDVizeWyMyq8LGzkgME.png?width=320&height=240",
+            "alt": "A still life of flowers, a vase and fruit drawn from Gaussian splats on a Nintendo 64",
+            "credit": "Image: PureMetal Labs, via Radiance Fields"
+          },
+          "body": [
+            "PureMetal Labs has made a cartridge that renders a still life of flowers, fruit and a checked cloth as Gaussian splats on an unmodified Nintendo 64 with its standard 4 MB of memory. Only the room around it uses ordinary triangles.",
+            "The work is split across the old hardware rather neatly. The main processor discards splats that face away and sorts the rest from back to front. The console's coprocessor projects them eight at a time, and the graphics chip paints each one as a soft textured rectangle. The scene holds up to 4,096 splats, but a controller picks how many to draw, settling at around 480 to 600 a frame to hold 30 fps.",
+            "These splats were not trained on photos: a Python script places them over mathematical shapes and calculates the lighting beforehand. The ROM and source are on GitHub under the MIT licence, though the source won't build yet because one library is unreleased."
+          ],
+          "why": "It is a joy, and also a tidy lesson in budgets: cull early, sort cheaply and let a controller trade splat count for frame rate. The same thinking applies to standalone headsets.",
+          "sources": [
+            { "name": "Radiance Fields", "title": "A Stock Nintendo 64 Now Runs Gaussian Splatting", "url": "https://radiancefields.com/a-stock-nintendo-64-now-runs-gaussian-splatting" }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-17",
       "intro": "Every big engine shipped something in the same ten days, the first Android XR glasses went on sale, and agents started inventing their own bureaucracy.",
       "stories": [
